@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Studio — Creative Digital Agency</title>
+  <meta name="description" content="Nova Studio is a premium creative digital agency specializing in UI/UX design, web development, brand identity, and motion design." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">NOVA</div>
+      <div class="loader__bar"><div class="loader__progress" id="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">NOVA<span class="nav__logo-dot">.</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#work" class="nav__link">Work</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav__cta">Start a Project</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero__content">
+      <p class="hero__tag" data-animate="fade-up">Creative Digital Agency</p>
+      <h1 class="hero__title" data-animate="fade-up">
+        We Craft<br />
+        <span class="gradient-text">Digital Experiences</span>
+      </h1>
+      <p class="hero__subtitle" data-animate="fade-up">Strategy. Design. Development.</p>
+      <div class="hero__actions" data-animate="fade-up">
+        <a href="#work" class="btn btn--primary">View Our Work</a>
+        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll" data-animate="fade-up">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">We Turn Bold Ideas Into <span class="gradient-text">Digital Reality</span></h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text" data-animate="fade-up">
+          <p class="about__lead">Nova Studio is a multidisciplinary creative agency that partners with ambitious brands to create exceptional digital products and experiences.</p>
+          <p>We believe in the power of design-driven development. Our team of designers, developers, and strategists work together to deliver solutions that not only look stunning but drive real results.</p>
+        </div>
+        <div class="about__stats">
+          <div class="stat" data-animate="fade-up">
+            <span class="stat__number" data-count="150">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Projects Delivered</span>
+          </div>
+          <div class="stat" data-animate="fade-up">
+            <span class="stat__number" data-count="8">0</span>
+            <span class="stat__label">Years of Experience</span>
+          </div>
+          <div class="stat" data-animate="fade-up">
+            <span class="stat__number" data-count="45">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Happy Clients</span>
+          </div>
+          <div class="stat" data-animate="fade-up">
+            <span class="stat__number" data-count="12">0</span>
+            <span class="stat__label">Design Awards</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card" data-animate="fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="service-card__title">UI/UX Design</h3>
+          <p class="service-card__desc">User-centered interfaces that delight and convert. From wireframes to pixel-perfect designs.</p>
+          <span class="service-card__arrow">&rarr;</span>
+        </div>
+        <div class="service-card" data-animate="fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          </div>
+          <h3 class="service-card__title">Web Development</h3>
+          <p class="service-card__desc">Performant, accessible, and scalable web applications built with modern technologies.</p>
+          <span class="service-card__arrow">&rarr;</span>
+        </div>
+        <div class="service-card" data-animate="fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h3 class="service-card__title">Brand Identity</h3>
+          <p class="service-card__desc">Comprehensive branding that tells your story. Logos, guidelines, and visual systems.</p>
+          <span class="service-card__arrow">&rarr;</span>
+        </div>
+        <div class="service-card" data-animate="fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7zM14 5H3a2 2 0 00-2 2v10a2 2 0 002 2h11a2 2 0 002-2V7a2 2 0 00-2-2z"/></svg>
+          </div>
+          <h3 class="service-card__title">Motion Design</h3>
+          <p class="service-card__desc">Captivating animations and micro-interactions that bring your digital products to life.</p>
+          <span class="service-card__arrow">&rarr;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Portfolio Section -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Selected Projects</span>
+        <h2 class="section-title">Our <span class="gradient-text">Work</span></h2>
+      </div>
+      <div class="work__filters" data-animate="fade-up">
+        <button class="work__filter active" data-filter="all">All</button>
+        <button class="work__filter" data-filter="branding">Branding</button>
+        <button class="work__filter" data-filter="uiux">UI/UX</button>
+        <button class="work__filter" data-filter="development">Development</button>
+        <button class="work__filter" data-filter="animation">Animation</button>
+      </div>
+      <div class="work__grid" id="work-grid">
+        <div class="work-card" data-category="branding" data-animate="fade-up">
+          <div class="work-card__img">
+            <img src="images/portfolio_project_1_1772190232692.png" alt="Aura Brand project" loading="lazy" />
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__category">Branding</span>
+            <h3 class="work-card__title">Aura Brand</h3>
+          </div>
+        </div>
+        <div class="work-card" data-category="uiux" data-animate="fade-up">
+          <div class="work-card__img">
+            <img src="images/portfolio_project_2_1772190248365.png" alt="Neonix App project" loading="lazy" />
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__category">UI/UX</span>
+            <h3 class="work-card__title">Neonix App</h3>
+          </div>
+        </div>
+        <div class="work-card" data-category="branding" data-animate="fade-up">
+          <div class="work-card__img">
+            <img src="images/portfolio_project_3_1772190264430.png" alt="Vertex Identity project" loading="lazy" />
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__category">Branding</span>
+            <h3 class="work-card__title">Vertex Identity</h3>
+          </div>
+        </div>
+        <div class="work-card" data-category="animation" data-animate="fade-up">
+          <div class="work-card__img">
+            <img src="images/portfolio_project_4_1772190291977.png" alt="Pulse Motion project" loading="lazy" />
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__category">Animation</span>
+            <h3 class="work-card__title">Pulse Motion</h3>
+          </div>
+        </div>
+        <div class="work-card" data-category="development" data-animate="fade-up">
+          <div class="work-card__img">
+            <img src="images/portfolio_project_5_1772190306822.png" alt="Drift Commerce project" loading="lazy" />
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__category">Development</span>
+            <h3 class="work-card__title">Drift Commerce</h3>
+          </div>
+        </div>
+        <div class="work-card" data-category="uiux" data-animate="fade-up">
+          <div class="work-card__img">
+            <img src="images/portfolio_project_6_1772190322273.png" alt="Zenith Dashboard project" loading="lazy" />
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__category">UI/UX</span>
+            <h3 class="work-card__title">Zenith Dashboard</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Client Love</span>
+        <h2 class="section-title">What They <span class="gradient-text">Say</span></h2>
+      </div>
+      <div class="testimonials__carousel" data-animate="fade-up">
+        <div class="testimonial active" id="testimonial-0">
+          <p class="testimonial__text">"Nova Studio transformed our brand entirely. Their attention to detail and creative vision exceeded every expectation. The results speak for themselves."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">JM</div>
+            <div>
+              <span class="testimonial__name">James Mitchell</span>
+              <span class="testimonial__role">CEO, Aura Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial" id="testimonial-1">
+          <p class="testimonial__text">"Working with Nova was a game-changer. They don't just design — they think strategically about every pixel. Our conversion rate increased by 340%."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">SK</div>
+            <div>
+              <span class="testimonial__name">Sarah Kim</span>
+              <span class="testimonial__role">Founder, Neonix</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial" id="testimonial-2">
+          <p class="testimonial__text">"The team at Nova Studio delivered a stunning website that perfectly captures our brand. Fast, responsive, and beautifully crafted."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">DP</div>
+            <div>
+              <span class="testimonial__name">David Park</span>
+              <span class="testimonial__role">Director, Vertex Corp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__dots">
+        <button class="testimonials__dot active" data-index="0" aria-label="Testimonial 1"></button>
+        <button class="testimonials__dot" data-index="1" aria-label="Testimonial 2"></button>
+        <button class="testimonials__dot" data-index="2" aria-label="Testimonial 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Let's Build Something <span class="gradient-text">Great</span></h2>
+      </div>
+      <div class="contact__grid">
+        <form class="contact__form glass-card" data-animate="fade-up" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="project-type">Project Type</label>
+              <select id="project-type" name="project-type">
+                <option value="">Select type...</option>
+                <option>Website Design</option>
+                <option>Brand Identity</option>
+                <option>Web Application</option>
+                <option>Motion Design</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="">Select range...</option>
+                <option>$5k - $10k</option>
+                <option>$10k - $25k</option>
+                <option>$25k - $50k</option>
+                <option>$50k+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        </form>
+        <div class="contact__info" data-animate="fade-up">
+          <div class="contact__info-block">
+            <h4>Email</h4>
+            <a href="mailto:hello@novastudio.co">hello@novastudio.co</a>
+          </div>
+          <div class="contact__info-block">
+            <h4>Phone</h4>
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+          </div>
+          <div class="contact__info-block">
+            <h4>Office</h4>
+            <p>123 Creative Ave, Suite 400<br />San Francisco, CA 94102</p>
+          </div>
+          <div class="contact__socials">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016.02 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm7.94 5.81a10.15 10.15 0 012.22 6.33c-.32-.07-3.56-.72-6.83-.31-.07-.17-.14-.33-.22-.5-.22-.47-.46-.94-.72-1.39 3.58-1.46 5.2-3.56 5.55-4.13zM12 1.84c2.71 0 5.19 1.04 7.05 2.74-.29.5-1.74 2.49-5.19 3.78A62.41 62.41 0 0010 2.07a10.2 10.2 0 012-.23zm-4.14.79c.42.67 2.23 3.54 3.98 6.17-5.02 1.33-9.44 1.3-9.93 1.3A10.19 10.19 0 017.86 2.63zM1.84 12v-.32c.48.01 5.63.08 10.97-1.57.31.6.6 1.21.86 1.82l-.42.12c-5.62 1.81-8.55 6.77-8.91 7.38A10.13 10.13 0 011.84 12zm10.16 10.16a10.14 10.14 0 01-6.8-2.62c.28-.55 2.51-4.84 8.61-7.07l.07-.02a53.53 53.53 0 012.34 8.3A10.12 10.12 0 0112 22.16zm4.44-1.62a54.47 54.47 0 00-2.18-7.9c3.09-.49 5.8.32 6.12.42a10.18 10.18 0 01-3.94 7.48z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Nova Studio. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/three-scene.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
