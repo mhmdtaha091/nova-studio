@@ -1,15 +1,12 @@
-﻿#  nova studio.Value.ToUpper() ova nova studio.Value.ToUpper() tudio
+﻿# Nova Studio
 
-Creative Digital Agency — Premium portfolio site with 3D hero, GSAP animations, and custom cursor. Built with vanilla HTML/CSS/JS.
+Creative Digital Agency — Premium portfolio site with 3D hero, GSAP animations, and custom cursor.
 
 ## Tech Stack
-HTML • CSS • JavaScript • GSAP • Three.js
+HTML, CSS, JavaScript, GSAP, Three.js
 
-## Getting Started
-```bash
-git clone https://github.com/mhmdtaha091/nova-studio.git
-cd nova-studio
-```
+## Live Demo
+[View Live](https://nova-studio.vercel.app)
 
 ## License
 MIT
